@@ -1,0 +1,7 @@
+{
+  "name": "Mindful - AI Voice Journal",
+  "description": "A daily journaling app that transcribes your voice and uses Gemini to organize your thoughts, track your mood, and provide daily reflections.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
